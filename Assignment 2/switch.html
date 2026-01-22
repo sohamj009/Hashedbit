@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate</title>
+</head>
+<body>
+<script>
+let a= parseFloat(prompt("Enten First Number: "));
+let b= parseFloat(prompt("Enter Second Number: "));
+let op= prompt("Enter operation you want to perform (add, subtract, multiply, divide): ")
+
+
+let result=calculate(a,b,op);
+
+document.writeln(result);
+
+function calculate(a,b,op){
+    switch(op){
+        case "add": return a+b;
+        
+        case "subtract": return a-b;
+
+        case "multiply": return a*b;
+
+        case "divide": return a/b;
+
+        default: return "Invalid";
+
+    }
+}
+</script>
+</body>
+</html>

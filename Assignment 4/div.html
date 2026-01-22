@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<div id="container"></div>
+
+<script>
+function createDiv(width, height, text) {
+    let container = document.getElementById("container");
+
+    let newDiv = document.createElement("div");
+    newDiv.style.width = width + "px";
+    newDiv.style.height = height + "px";
+    newDiv.style.border = "2px solid black";
+    newDiv.style.backgroundColor = "#f2f2f2";
+    newDiv.style.margin = "20px";
+    newDiv.style.padding = "10px";
+    newDiv.innerText = text;
+
+    container.appendChild(newDiv);
+}
+
+window.createDiv = createDiv;
+
+createDiv(300, 150, "New Div");
+</script>
+
+</body>
+</html>
